@@ -5,3 +5,4 @@ class MahsulotSerializer(serializers.ModelSerializer):
     class Meta:
         model = Mahsulot
         fields = '__all__'
+        
